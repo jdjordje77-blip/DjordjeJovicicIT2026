@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jdjordje77-blip.github.io/DjordjeJovicicIT2026/sitemap.xml
