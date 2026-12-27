@@ -125,3 +125,19 @@ section ul {
     margin-top: 10px;
     padding-left: 20px;
 }
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  nav, header, .container, main {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
